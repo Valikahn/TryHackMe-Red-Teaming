@@ -94,7 +94,7 @@ The official Red Teaming learning path does not currently contain dedicated chal
 
 These rooms are not official components of the Red Teaming pathway. They have been grouped according to their strongest practical alignment, although several challenges cover techniques from more than one section.
 
-| No. | Section | Challenge | Difficulty | Status | Why It Fits |
+| No. | Section | Difficulty | Status | Challenge | Why It Fits |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Initial Access | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Capture!](https://tryhackme.com/room/capture) | Focuses on bypassing a protected login form and defeating custom rate-limiting controls, making it suitable for practising password attacks and initial access techniques. |
 | 2 | Initial Access | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Anthem](https://tryhackme.com/room/anthem) | Requires website reconnaissance, intelligence gathering, credential discovery and remote access to a Windows host. |
