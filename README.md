@@ -110,27 +110,46 @@ At the time this README was created, the path contained six sections, 36 hands-o
 
 The tools used will vary according to the room, engagement stage and target behaviour. The following list is representative rather than exhaustive.
 
-| Reconnaissance and Enumeration | Initial Access and Credentials | Post Compromise and Active Directory | Evasion and Command and Control |
-| --- | --- | --- | --- |
-| [Nmap](https://nmap.org/) | [Burp Suite](https://www.kali.org/tools/burpsuite/) | [NetExec](https://www.kali.org/tools/netexec/) | PowerShell |
-| [RustScan](https://github.com/RustScan/RustScan) | [Hydra](https://www.kali.org/tools/hydra/) | [Impacket](https://www.kali.org/tools/impacket-scripts/) | Windows API |
-| [Gobuster](https://www.kali.org/tools/gobuster/) | [John the Ripper](https://www.kali.org/tools/john/) | [BloodHound](https://www.kali.org/tools/bloodhound/) | Metasploit Framework |
-| [ffuf](https://www.kali.org/tools/ffuf/) | [Hashcat](https://www.kali.org/tools/hashcat/) | [Evil-WinRM](https://www.kali.org/tools/evil-winrm/) | Sliver |
-| [Feroxbuster](https://www.kali.org/tools/feroxbuster/) | [Responder](https://www.kali.org/tools/responder/) | Mimikatz | Covenant |
-| [Amass](https://www.kali.org/tools/amass/) | [Evilginx2](https://www.kali.org/tools/evilginx2/) | Rubeus | Cobalt Strike concepts |
-| [theHarvester](https://www.kali.org/tools/theharvester/) | Social engineering tooling | PowerView | Veil |
-| [Dig](https://www.kali.org/tools/bind9/#dig) | Payload generation tools | SharpHound | msfvenom |
-| [Wireshark](https://www.kali.org/tools/wireshark/) | Netcat | Chisel | Sysinternals |
-| [Scapy](https://www.kali.org/tools/scapy/) | SSH and OpenSSH | Sshuttle | Living-off-the-land binaries and scripts |
+### Reconnaissance, Initial Access and Credentials
 
-Additional references may include:
+| Reconnaissance and Enumeration | Initial Access and Credentials |
+| --- | --- |
+| [Nmap](https://nmap.org/) | [Burp Suite](https://portswigger.net/burp) |
+| [RustScan](https://github.com/RustScan/RustScan) | [Hydra](https://github.com/vanhauser-thc/thc-hydra) |
+| [Gobuster](https://github.com/OJ/gobuster) | [John the Ripper](https://www.openwall.com/john/) |
+| [ffuf](https://github.com/ffuf/ffuf) | [Hashcat](https://hashcat.net/hashcat/) |
+| [Feroxbuster](https://github.com/epi052/feroxbuster) | [Responder](https://github.com/lgandx/Responder) |
+| [Amass](https://github.com/owasp-amass/amass) | [Evilginx2](https://github.com/kgretzky/evilginx2) |
+| [theHarvester](https://github.com/laramies/theHarvester) | [GoPhish](https://getgophish.com/) |
+| [Dig](https://www.isc.org/bind/) | [Social-Engineer Toolkit](https://github.com/trustedsec/social-engineer-toolkit) |
+| [Wireshark](https://www.wireshark.org/) | [msfvenom](https://docs.metasploit.com/docs/using-metasploit/basics/how-to-use-msfvenom.html) |
+| [Scapy](https://scapy.net/) | [Netcat](https://nmap.org/ncat/) |
 
-- [MITRE ATT&CK](https://attack.mitre.org/);
-- [LOLBAS](https://lolbas-project.github.io/);
-- [GTFOBins](https://gtfobins.github.io/);
-- [HackTricks](https://book.hacktricks.wiki/);
-- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings); and
-- [SecLists](https://github.com/danielmiessler/SecLists).
+### Post Compromise, Active Directory, Evasion and Command and Control
+
+| Post Compromise and Active Directory | Evasion and Command and Control |
+| --- | --- |
+| [NetExec](https://github.com/Pennyw0rth/NetExec) | [PowerShell](https://learn.microsoft.com/en-us/powershell/) |
+| [Impacket](https://github.com/fortra/impacket) | [Windows API](https://learn.microsoft.com/en-us/windows/win32/api/) |
+| [BloodHound](https://github.com/SpecterOps/BloodHound) | [Metasploit Framework](https://www.metasploit.com/) |
+| [Evil-WinRM](https://github.com/Hackplayers/evil-winrm) | [Sliver](https://github.com/BishopFox/sliver) |
+| [Mimikatz](https://github.com/gentilkiwi/mimikatz) | [Covenant](https://github.com/cobbr/Covenant) |
+| [Rubeus](https://github.com/GhostPack/Rubeus) | [Cobalt Strike](https://www.cobaltstrike.com/) |
+| [PowerView](https://github.com/PowerShellMafia/PowerSploit/tree/master/Recon) | [Veil](https://github.com/Veil-Framework/Veil) |
+| [SharpHound](https://github.com/SpecterOps/SharpHound) | [Sysinternals](https://learn.microsoft.com/en-us/sysinternals/) |
+| [Chisel](https://github.com/jpillora/chisel) | [LOLBAS](https://lolbas-project.github.io/) |
+| [Sshuttle](https://github.com/sshuttle/sshuttle) | [Donut](https://github.com/TheWover/donut) |
+
+### Additional References
+
+| Reference | Primary Use |
+| --- | --- |
+| [MITRE ATT&CK](https://attack.mitre.org/) | Adversary tactics, techniques and procedure mapping. |
+| [LOLBAS](https://lolbas-project.github.io/) | Windows living-off-the-land binaries, scripts and libraries. |
+| [GTFOBins](https://gtfobins.github.io/) | Unix binary abuse and privilege escalation reference. |
+| [HackTricks](https://book.hacktricks.wiki/) | Penetration testing and red teaming reference material. |
+| [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Payload examples and exploitation techniques. |
+| [SecLists](https://github.com/danielmiessler/SecLists) | Wordlists for enumeration, fuzzing and password attacks. |
 
 On my Kali Linux system, SecLists wordlists are accessed from:
 
