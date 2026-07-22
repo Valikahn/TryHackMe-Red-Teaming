@@ -1,8 +1,8 @@
 # Red Teaming Writeups  ![Pathway Status](https://img.shields.io/badge/pathway-coming_soon-red?style=for-the-badge)
 ![Banner](./IMAGES/redteaming_img.png?raw=true)
-![License](https://img.shields.io/badge/License-CC_BY_4.0-green) ![Writeups](https://img.shields.io/badge/Published_Writeups-0-blue) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/v4l1k4hn) ![GitHub User's stars](https://img.shields.io/github/stars/valikahn?style=flat&logo=github) ![Discord](https://img.shields.io/discord/521382216299839518?style=flat&logo=discord&color=purple) [![TryHackMe Profile](https://img.shields.io/badge/TryHackMe-Certificates-black)](https://tryhackme.com/p/V4L1K4HN?tab=certificates)
+![License](https://img.shields.io/badge/License-CC_BY_4.0-green) ![Writeups](https://img.shields.io/badge/Published_Writeups-0/13-blue) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/v4l1k4hn) ![GitHub User's stars](https://img.shields.io/github/stars/valikahn?style=flat&logo=github) ![Discord](https://img.shields.io/discord/521382216299839518?style=flat&logo=discord&color=purple) [![TryHackMe Profile](https://img.shields.io/badge/TryHackMe-Certificates-black)](https://tryhackme.com/p/V4L1K4HN?tab=certificates)
 
-### **As of 22 July 2026, this learning path does not contain any official challenge rooms from [TryHackMe](https://tryhackme.com/path/outline/redteaming); therefore, this repository will remain on hold until challenges are added, which may occur if an examination is introduced, and the pathway will be monitored closely so that any future additions or updates can be documented accordingly.**
+### **As of 22 July 2026, the official [TryHackMe Red Teaming](https://tryhackme.com/path/outline/redteaming) learning path does not contain any dedicated challenge rooms. This repository therefore includes a separate selection of suggested TryHackMe challenges that align with Sections 2-6 of the pathway; these are personal recommendations and are not official components of the learning path. The pathway will continue to be monitored, and this repository will be updated if TryHackMe adds official challenges, an examination or any other relevant content.**
 ---
 This repository contains my personal [TryHackMe](https://tryhackme.com/) writeups, study notes and walkthroughs from the [TryHackMe Red Teaming](https://tryhackme.com/path/outline/redteaming) learning path.
 
@@ -88,10 +88,27 @@ At the time this README was created, the path contained six sections, 36 hands-o
 
 ## Published Writeups
 
-| No. | Section | Challenge | Difficulty | Status |
-| --- | --- | --- | --- | --- |
-| 1 | To be confirmed | To be confirmed | To be confirmed | ![Pathway Status](https://img.shields.io/badge/challenge-coming_soon-red?style=for-the-badge) |
-| 2 | To be confirmed | To be confirmed | To be confirmed | ![Pathway Status](https://img.shields.io/badge/challenge-coming_soon-red?style=for-the-badge) |
+### Suggested Red Teaming Challenges
+
+The official Red Teaming learning path does not currently contain dedicated challenge rooms. The following TryHackMe challenges have therefore been selected as suitable opportunities to apply the knowledge developed throughout Sections 2-6 of the pathway.
+
+These rooms are not official components of the Red Teaming pathway. They have been grouped according to their strongest practical alignment, although several challenges cover techniques from more than one section.
+
+| No. | Section | Challenge | Difficulty | Status | Why It Fits |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Initial Access | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Capture!](https://tryhackme.com/room/capture) | Focuses on bypassing a protected login form and defeating custom rate-limiting controls, making it suitable for practising password attacks and initial access techniques. |
+| 2 | Initial Access | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Anthem](https://tryhackme.com/room/anthem) | Requires website reconnaissance, intelligence gathering, credential discovery and remote access to a Windows host. |
+| 3 | Post Compromise | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [GoldenEye](https://tryhackme.com/room/goldeneye) | Involves service enumeration, hostname configuration, credential discovery and the use of gathered intelligence to obtain access. |
+| 4 | Post Compromise | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Relevant](https://tryhackme.com/room/relevant) | Presents a black-box penetration testing engagement requiring enumeration, exploitation, privilege escalation and reporting of multiple vulnerabilities. |
+| 5 | Post Compromise | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Retro](https://tryhackme.com/room/retro) | Provides a Windows attack chain involving enumeration, initial compromise and privilege escalation through more than one possible route. |
+| 6 | Host Evasions | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Blueprint](https://tryhackme.com/room/blueprint) | Requires compromise of a Windows machine, credential recovery and escalation to the highest local privilege level. |
+| 7 | Host Evasions | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Enterprise](https://tryhackme.com/room/enterprise) | Requires the compromise of a Windows domain controller and closely resembles a small Active Directory engagement. |
+| 8 | Network Security Evasion | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Hack Back](https://tryhackme.com/room/hackback) | Suitable as an advanced Windows-focused challenge where careful tooling, payload execution and defensive-control awareness are important. |
+| 9 | Network Security Evasion | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [RazorBlack](https://tryhackme.com/room/raz0rblack) | Explicitly tests Active Directory enumeration and exploitation knowledge through a multi-stage Windows challenge. |
+| 10 | Network Security Evasion | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Fusion Corp](https://tryhackme.com/room/fusioncorp) | Simulates a return engagement against a corporate Windows environment and requires the tester to identify remaining attack paths. |
+| 11 | Compromising Active Directory | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Reset](https://tryhackme.com/room/resetui) | A hard Active Directory challenge requiring the compromise of a simulated corporate domain environment. |
+| 12 | Compromising Active Directory | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Operation Endgame](https://tryhackme.com/room/operationendgame) | A dedicated hard challenge focused on exploiting an Active Directory environment. |
+| 13 | Compromising Active Directory | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Attacktive Directory](https://tryhackme.com/room/attacktivedirectory) | Although now more guided than a traditional challenge, it remains useful preparation for Active Directory enumeration, Kerberos attacks and domain compromise. |
 
 > [!NOTE]
 > TryHackMe may update room names, URLs, ordering or path content. Direct room links will be added or corrected as each module is completed and documented.
