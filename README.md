@@ -94,21 +94,74 @@ The official Red Teaming learning path does not currently contain dedicated chal
 
 These rooms are not official components of the Red Teaming pathway. They have been grouped according to their strongest practical alignment, although several challenges cover techniques from more than one section.
 
-| No. | Section | Difficulty | Status | Challenge | Why It Fits |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Initial Access | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Capture!](https://tryhackme.com/room/capture) | Develops initial access skills through login-form analysis, password attacks and the circumvention of application-level rate limiting. |
-| 2 | Initial Access | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Anthem](https://tryhackme.com/room/anthem) | Reinforces reconnaissance, open-source intelligence gathering, credential discovery and the identification of a viable route into a Windows host. |
-| 3 | Post Compromise | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [GoldenEye](https://tryhackme.com/room/goldeneye) | Requires continued enumeration after service discovery, credential reuse and progression through several services to deepen access within the target. |
-| 4 | Post Compromise | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Relevant](https://tryhackme.com/room/relevant) | Provides a complete post-compromise workflow involving host enumeration, exploitation, privilege escalation and validation of impact within a Windows environment. |
-| 5 | Post Compromise | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Retro](https://tryhackme.com/room/retro) | Builds post-compromise skills through Windows enumeration, local privilege escalation and the identification of alternative routes to higher privileges. |
-| 6 | Host Evasions | ![Easy](https://img.shields.io/badge/Easy-brightgreen) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Blueprint](https://tryhackme.com/room/blueprint) | Provides a Windows environment in which payload selection, execution methods and interaction with host protections can be considered alongside credential recovery and privilege escalation. |
-| 7 | Host Evasions | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Enterprise](https://tryhackme.com/room/enterprise) | Encourages careful Windows tradecraft, controlled tool execution and consideration of host-based defensive controls while progressing towards compromise of a domain controller. |
-| 8 | Network Security Evasion | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Hack Back](https://tryhackme.com/room/hackback) | Supports network evasion practice by requiring careful traffic generation, selective service interaction and awareness of how offensive activity may be detected across the environment. |
-| 9 | Network Security Evasion | ![Medium](https://img.shields.io/badge/Medium-orange) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [RazorBlack](https://tryhackme.com/room/raz0rblack) | Provides opportunities to practise controlled enumeration, authentication abuse and lateral movement while considering the network controls that may expose or restrict those actions. |
-| 10 | Network Security Evasion | ![Hard](https://img.shields.io/badge/Hard-red) | ![Planned](https://img.shields.io/badge/Planned-lightgrey) | [Fusion Corp](https://tryhackme.com/room/fusioncorp) | Simulates a return engagement where the operator must identify alternative attack paths, adapt network activity and work around controls introduced after an earlier compromise. |
-| 11 | Compromising Active Directory | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/blob/main/WRITEUPS/reset_challenge.md) | [Reset](https://tryhackme.com/room/resetui) | Applies Active Directory enumeration, credential access, lateral movement and domain compromise techniques within a simulated corporate environment. |
-| 12 | Compromising Active Directory | ![Hard](https://img.shields.io/badge/Hard-red) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/blob/main/WRITEUPS/operation_endgame_challenge.md) | [Operation Endgame](https://tryhackme.com/room/operationendgame) | Provides an advanced Active Directory attack scenario requiring the discovery and exploitation of domain-level weaknesses to achieve full compromise. |
-| 13 | Compromising Active Directory | ![Medium](https://img.shields.io/badge/Medium-orange) | [![Complete](https://img.shields.io/badge/Complete-brightgreen)](https://github.com/Valikahn/TryHackMe-Standalone-Challenge/blob/main/WRITEUPS/attacktive_directory_challenge.md) | [Attacktive Directory](https://tryhackme.com/room/attacktivedirectory) | Reinforces Active Directory enumeration, Kerberos-based credential attacks and the progression from an initial foothold towards domain compromise. |
+## Practical Training Roadmap
+
+The following challenges complement the theoretical learning material through 
+practical, hands-on penetration testing exercises within controlled TryHackMe 
+lab environments.
+
+### Training Progress
+
+| Total Challenges | Completed | Remaining | Progress |
+| :---: | :---: | :---: | :---: |
+| 13 | 3 | 10 | 23% |
+
+> [!NOTE]
+> Completed challenge badges link directly to their corresponding published 
+> technical writeups, where available.
+
+### Initial Access
+
+Develop reconnaissance, credential discovery and initial exploitation skills 
+to establish an initial foothold within a target environment.
+
+| No. | Challenge | Difficulty | Status | Learning Objectives |
+| :---: | --- | :---: | :---: | --- |
+| 01 | [Capture!][room-capture] | ![Easy][badge-easy] | ![Planned][badge-planned] | Login-form analysis, password attacks and application-level rate limiting. |
+| 02 | [Anthem][room-anthem] | ![Easy][badge-easy] | ![Planned][badge-planned] | Reconnaissance, open-source intelligence gathering, credential discovery and initial access. |
+
+### Post Compromise
+
+Build upon an established foothold through continued enumeration, credential 
+discovery, privilege escalation and validation of compromise.
+
+| No. | Challenge | Difficulty | Status | Learning Objectives |
+| :---: | --- | :---: | :---: | --- |
+| 03 | [GoldenEye][room-goldeneye] | ![Medium][badge-medium] | ![Planned][badge-planned] | Service enumeration, credential reuse and multi-stage attack progression. |
+| 04 | [Relevant][room-relevant] | ![Medium][badge-medium] | ![Planned][badge-planned] | Windows host enumeration, exploitation, privilege escalation and impact validation. |
+| 05 | [Retro][room-retro] | ![Hard][badge-hard] | ![Planned][badge-planned] | Windows enumeration, local privilege escalation and alternative escalation paths. |
+
+### Host Evasions
+
+Develop an understanding of host-based defensive controls, offensive tooling 
+and execution methods within Windows environments.
+
+| No. | Challenge | Difficulty | Status | Learning Objectives |
+| :---: | --- | :---: | :---: | --- |
+| 06 | [Blueprint][room-blueprint] | ![Easy][badge-easy] | ![Planned][badge-planned] | Payload selection, execution techniques, host protection awareness and credential recovery. |
+| 07 | [Enterprise][room-enterprise] | ![Hard][badge-hard] | ![Planned][badge-planned] | Windows tradecraft, controlled tool execution and host-based defensive controls. |
+
+### Network Security Evasion
+
+Explore network-based defensive controls and develop an understanding of 
+how offensive activity may be identified, restricted or detected.
+
+| No. | Challenge | Difficulty | Status | Learning Objectives |
+| :---: | --- | :---: | :---: | --- |
+| 08 | [Hack Back][room-hackback] | ![Hard][badge-hard] | ![Planned][badge-planned] | Controlled network traffic, selective service interaction and detection awareness. |
+| 09 | [RazorBlack][room-razorblack] | ![Medium][badge-medium] | ![Planned][badge-planned] | Controlled enumeration, authentication abuse, lateral movement and network security controls. |
+| 10 | [Fusion Corp][room-fusioncorp] | ![Hard][badge-hard] | ![Planned][badge-planned] | Alternative attack paths, adaptive network activity and defensive control awareness. |
+
+### Compromising Active Directory
+
+Develop practical skills in Active Directory security assessment, credential 
+access, lateral movement and domain compromise.
+
+| No. | Challenge | Difficulty | Status | Learning Objectives |
+| :---: | --- | :---: | :---: | --- |
+| 11 | [Reset][room-reset] | ![Hard][badge-hard] | [![Complete][badge-complete]][writeup-reset] | Active Directory enumeration, credential access, lateral movement and domain compromise. |
+| 12 | [Operation Endgame][room-operation-endgame] | ![Hard][badge-hard] | [![Complete][badge-complete]][writeup-operation-endgame] | Advanced Active Directory assessment, domain-level weaknesses and compromise. |
+| 13 | [Attacktive Directory][room-attacktive-directory] | ![Medium][badge-medium] | [![Complete][badge-complete]][writeup-attacktive-directory] | Active Directory enumeration, Kerberos-based credential attacks and domain compromise. |
 
 > [!NOTE]
 > TryHackMe may update room names, URLs, ordering or path content. Direct room links will be added or corrected as each module is completed and documented.
@@ -317,3 +370,46 @@ See the [LICENSE](./LICENSE) file for the complete legal terms.
 
 **Powered on ☕ made with ❤️ by [V4L1K4HN](https://tryhackme.com/p/V4L1K4HN)**  
 ⭐ If this project is useful, consider starring it on GitHub.
+
+<!-- ================================================== -->
+<!-- DIFFICULTY BADGES                                  -->
+<!-- ================================================== -->
+
+[badge-easy]: https://img.shields.io/badge/Easy-brightgreen
+[badge-medium]: https://img.shields.io/badge/Medium-orange
+[badge-hard]: https://img.shields.io/badge/Hard-red
+[badge-insane]: https://img.shields.io/badge/Insane-purple
+
+<!-- ================================================== -->
+<!-- PROGRESS BADGES                                    -->
+<!-- ================================================== -->
+
+[badge-planned]: https://img.shields.io/badge/Planned-lightgrey
+[badge-in-progress]: https://img.shields.io/badge/In_Progress-blue
+[badge-complete]: https://img.shields.io/badge/Complete-brightgreen
+
+<!-- ================================================== -->
+<!-- TRYHACKME ROOM LINKS                               -->
+<!-- ================================================== -->
+
+[room-capture]: https://tryhackme.com/room/capture
+[room-anthem]: https://tryhackme.com/room/anthem
+[room-goldeneye]: https://tryhackme.com/room/goldeneye
+[room-relevant]: https://tryhackme.com/room/relevant
+[room-retro]: https://tryhackme.com/room/retro
+[room-blueprint]: https://tryhackme.com/room/blueprint
+[room-enterprise]: https://tryhackme.com/room/enterprise
+[room-hackback]: https://tryhackme.com/room/hackback
+[room-razorblack]: https://tryhackme.com/room/raz0rblack
+[room-fusioncorp]: https://tryhackme.com/room/fusioncorp
+[room-reset]: https://tryhackme.com/room/resetui
+[room-operation-endgame]: https://tryhackme.com/room/operationendgame
+[room-attacktive-directory]: https://tryhackme.com/room/attacktivedirectory
+
+<!-- ================================================== -->
+<!-- GITHUB WRITEUP LINKS                               -->
+<!-- ================================================== -->
+
+[writeup-reset]: https://github.com/Valikahn/TryHackMe-Standalone-Challenge/blob/main/WRITEUPS/reset_challenge.md
+[writeup-operation-endgame]: https://github.com/Valikahn/TryHackMe-Standalone-Challenge/blob/main/WRITEUPS/operation_endgame_challenge.md
+[writeup-attacktive-directory]: https://github.com/Valikahn/TryHackMe-Standalone-Challenge/blob/main/WRITEUPS/attacktive_directory_challenge.md
